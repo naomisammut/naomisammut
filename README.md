@@ -11,6 +11,7 @@ I'm Naomi, a website & game developer from Malta and a recent MCAST graduate (BS
 <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" title="Visual Studio" height="40"></a>
 <a href="#"><img src="https://cdn.simpleicons.org/blender/E87D0D" alt="Blender" title="Blender" height="40"></a>
 <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="Jira" title="Jira" height="40"></a>
+<a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Notion-logo.svg" alt="Notion" title="Notion" height="40"></a>
 <a href="#"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white"><img src="https://cdn.simpleicons.org/github/black" alt="GitHub" title="GitHub" height="40"></picture></a>
 
 </samp>
