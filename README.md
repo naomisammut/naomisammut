@@ -24,6 +24,7 @@
 
 ### Workflow
 <a href="#"><img src="https://cdn.simpleicons.org/odoo/A77BC0" alt="Odoo" title="Odoo" height="40"></a>
+<a href="#"><img src="https://cdn.simpleicons.org/cloudflare/F38020" alt="Cloudflare" title="Cloudflare" height="40"></a>
 <a href="#"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="Jira" title="Jira" height="40"></a>
 <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Notion-logo.svg" alt="Notion" title="Notion" height="40"></a>
 <a href="#"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white"><img src="https://cdn.simpleicons.org/github/black" alt="GitHub" title="GitHub" height="40"></picture></a>
